@@ -1,140 +1,95 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My GitHub, walked through · Kevin Benson</title>
-  <meta name="description" content="A guided tour of my GitHub, from DSA problems in 2024 to production systems in 2026.">
-  <meta property="og:title" content="My GitHub, walked through">
-  <meta property="og:description" content="From DSA problems in 2024 to production systems in 2026, repo by repo.">
-  <meta property="og:type" content="article">
-  <link rel="canonical" href="https://kevinbenson.in/blog/github-walkthrough/">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A walk through my GitHub | Kevin Benson</title>
+<meta name="description" content="A guided tour of Kevin Benson&#x27;s GitHub: RationMart, the Autonomous Company Operator, Scholarship Navigator, Ledger, and the learning repositories.">
+<meta property="og:title" content="A walk through my GitHub | Kevin Benson">
+<meta property="og:description" content="A guided tour of Kevin Benson&#x27;s GitHub: RationMart, the Autonomous Company Operator, Scholarship Navigator, Ledger, and the learning repositories.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kevinbenson.in/blog/github-walkthrough/">
+<link rel="canonical" href="https://kevinbenson.in/blog/github-walkthrough/">
+<meta name="author" content="Kudali Kevin Benson">
+<meta name="theme-color" content="#F2F4F1">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../fonts/familjen-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../style.css">
+<script>document.documentElement.className = 'js';</script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="/"><span class="brand-mark">KB</span>Kevin Benson</a>
-      <nav class="site-nav" aria-label="Main">
-        <a href="/#work">Work</a>
-        <a href="/blog/" aria-current="page">Writing</a>
-        <a href="/#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M6 23 C11 23 11 9 16 9 S21 23 26 23" fill="none" stroke="#3FBF9F" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="9" r="3.2" fill="#F0B429"/></svg>Kevin Benson</a>
+    <nav class="site-nav" aria-label="Main"><a href="../../blog/road-to-iit/">Story</a><a href="../../#work">Work</a><a href="../../blog/" aria-current="page">Writing</a><a href="https://github.com/kevinking1983">GitHub</a></nav>
+  </div>
+</header>
+<main id="main">
+<header class="post-head">
+  <div class="wrap">
+    <a class="crumb" href="../../blog/">Writing</a>
+    <h1>A walk through my GitHub</h1>
+    <p class="dek">Where to look, and what each repository shows.</p>
+    <p class="meta">6 min read</p>
+  </div>
+</header>
+<article class="prose">
+  <p>A GitHub profile is hard to read from the outside: a list of names and dates. This is the tour I would give if we were sitting together, with the files worth opening first.</p>
 
-  <main id="main">
-    <header class="article-head">
-      <div class="inner">
-        <a class="back" href="/blog/">← All writing</a>
-        <p class="eyebrow">Walkthrough</p>
-        <h1>My GitHub, walked through</h1>
-        <p class="dek">A guided tour, oldest to newest: from data-structure problems in 2024, through a year of teaching myself the stack, to an AI agent that checks its own work and a production grocery platform.</p>
-        <div class="byline"><span>Kevin Benson</span><span>December 2026</span><span>8 min read</span><span><a href="https://github.com/kevinking1983">github.com/kevinking1983 ↗</a></span></div>
-      </div>
-    </header>
+  <h2 id="rationmart">RationMart</h2>
+  <p>The biggest one: the public copy of a grocery delivery platform I built for a Hyderabad business. Four apps, one backend, a data warehouse, and the rules for the AI agents that helped write it. <a href="../../blog/building-rationmart/">The story is here</a>; this is where to look in the code.</p>
+  <div class="table-scroll">
+  <table>
+    <thead><tr><th>Open this</th><th>To see</th></tr></thead>
+    <tbody>
+      <tr><td><a href="https://github.com/kevinking1983/rationmart/blob/HEAD/AGENTS.md">AGENTS.md</a></td><td>How the project is laid out, how to test a change, and what an agent must never do</td></tr>
+      <tr><td><a href="https://github.com/kevinking1983/rationmart/tree/HEAD/.claude/skills">.claude/skills</a></td><td>Step-by-step skills for a safe database change and a tested warehouse model</td></tr>
+      <tr><td><a href="https://github.com/kevinking1983/rationmart/tree/HEAD/supabase/migrations">supabase/migrations</a></td><td>The whole database, built in 198 numbered steps that are never edited</td></tr>
+      <tr><td><a href="https://github.com/kevinking1983/rationmart/tree/HEAD/supabase/tests">supabase/tests</a></td><td>SQL tests, including who is allowed to see which rows</td></tr>
+      <tr><td><a href="https://github.com/kevinking1983/rationmart/tree/HEAD/analytics">analytics</a></td><td>The Snowflake warehouse: dbt models, a read-only API, and the n8n morning summary</td></tr>
+      <tr><td><a href="https://github.com/kevinking1983/rationmart/blob/HEAD/docs/production/go-live.md">docs/production/go-live.md</a></td><td>The launch checklist and the playbooks for when things fail</td></tr>
+      <tr><td><a href="https://github.com/kevinking1983/rationmart/blob/HEAD/.gitlab-ci.yml">.gitlab-ci.yml</a></td><td>The CI/CD pipeline that builds and tests the apps, the database and the warehouse</td></tr>
+    </tbody>
+  </table>
+  </div>
 
-    <article class="article">
-      <div class="inner">
+  <h2 id="company-operator">Autonomous Company Operator</h2>
+  <p>An AI employee for QuickBite, a fictional food delivery company. Given a ticket like "my Coke wasn't in the bag", it works out the job from the company's own procedures, operates three separate back-office web apps in a real browser, asks a person when policy requires it, and then independently checks that the result really happened before reporting back with evidence.</p>
+  <figure>
+    <img src="../../images/company-operator-live.webp" alt="The operator's dashboard showing a live run" width="1440" height="900" loading="lazy">
+    <figcaption>The operator's dashboard during a live run.</figcaption>
+  </figure>
+  <p>What I would open first: <a href="https://github.com/kevinking1983/autonomous-company-operator/blob/HEAD/docs/ARCHITECTURE.md">the architecture</a>, then <a href="https://github.com/kevinking1983/autonomous-company-operator/blob/HEAD/docs/DECISIONS.md">the decisions behind it</a>, then <a href="https://github.com/kevinking1983/autonomous-company-operator/tree/HEAD/company_packs/quickbite">the company pack</a>, where the procedures and policies live as data, so new ticket types need no new code. It is typed Python with more than 200 tests, many of them run against the real sandbox in a browser.</p>
 
-        <h2>The map</h2>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>Stage</th><th>Repos</th><th>What it shows</th></tr></thead>
-            <tbody>
-              <tr><td>2024 · Foundations</td><td>DSA-problems, JS-tutorials</td><td>Problem solving and core JavaScript</td></tr>
-              <tr><td>2025 · Learning the stack</td><td>Full-NodeJS-tuts, Docker-Tuts, linuxos-and-bash-tuts, basic-aws-tuts, basic-mongodb-tuts, basic-typescript, basic-html-css</td><td>Backend, containers, Linux, cloud, databases</td></tr>
-              <tr><td>Late 2025 · First real projects</td><td>basic-aws-proj, JS-projects</td><td>Automation on AWS; 28 algorithms written out</td></tr>
-              <tr><td>2026 · Building products</td><td>MERNproj, reactnodeproj, scholarship-navigator, autonomous-company-operator, rationmart</td><td>Full products, tests, CI, AI agents and production systems</td></tr>
-            </tbody>
-          </table>
-        </div>
+  <h2 id="scholarship-navigator">Scholarship Navigator</h2>
+  <p>Team Twin Paradox's entry at HackIIITD 2026, held by the Tech Council of IIIT Delhi. Every year, scholarships go unclaimed because students never find them or give up on confusing forms. A student describes themselves once; the app searches government and private portals, reads each scheme's amount, deadline, eligibility and documents, explains why the student does or does not qualify, and pre-fills the application.</p>
+  <figure>
+    <img src="../../images/scholarship-navigator-results.webp" alt="Scholarship Navigator showing matched scholarships with reasons" width="1600" height="1150" loading="lazy">
+    <figcaption>Matched scholarships, each with the reasons a student qualifies or not.</figcaption>
+  </figure>
+  <p>The safety rules are enforced in code, not just promised: it never presses submit, never enters passwords or one-time codes, and never stores a student's sensitive details. Open <a href="https://github.com/kevinking1983/scholarship-navigator/blob/HEAD/backend/matcher.py">the matcher</a> to see how eligibility is decided.</p>
 
-        <h2>2024: foundations</h2>
-        <p>Everything starts with problem solving. <a href="https://github.com/kevinking1983/DSA-problems">DSA-problems</a> and <a href="https://github.com/kevinking1983/JS-tutorials">JS-tutorials</a> are where I practised the basics. Later, <a href="https://github.com/kevinking1983/JS-projects">JS-projects</a> collected <strong>28 classic algorithms</strong> written out in JavaScript: binary search, merge sort and quick sort, Floyd's cycle detection, topological sort with Kahn's algorithm, level-order traversal, sliding windows, a min-stack and a queue built from two stacks. It also has a small quiz app.</p>
+  <h2 id="ledger">Ledger: one app, built twice</h2>
+  <p>A sign-up, sign-in and protected-page app, built twice to compare two designs: once with <a href="https://github.com/kevinking1983/MERNproj">MongoDB, Express, React and Node</a>, and once with <a href="https://github.com/kevinking1983/reactnodeproj">React and Node on plain JSON files</a> with an append-only activity log. Both have password reset by email, and both were deployed.</p>
 
-        <h2>2025: teaching myself the stack</h2>
-        <p>In 2025 I worked through the tools that real systems run on, one repository per topic. I kept my notes and code public so the progress is visible:</p>
-        <ul>
-          <li><strong><a href="https://github.com/kevinking1983/Full-NodeJS-tuts">Full-NodeJS-tuts</a>:</strong> from the first <code>readline</code> program to custom modules, events, streams, npm, Express, REST routes and middleware.</li>
-          <li><strong><a href="https://github.com/kevinking1983/Docker-Tuts">Docker-Tuts</a>:</strong> step by step, from why virtual machines exist through images, containers, volumes and networking to multi-container Docker Compose and deployment.</li>
-          <li><strong><a href="https://github.com/kevinking1983/linuxos-and-bash-tuts">linuxos-and-bash-tuts</a>:</strong> the Linux command line and bash scripting.</li>
-          <li><strong>AWS, MongoDB, TypeScript, HTML/CSS:</strong> one repo each.</li>
-        </ul>
+  <h2 id="learning">The learning repositories</h2>
+  <p>Behind the projects are the repositories where I learned the basics, in public: <a href="https://github.com/kevinking1983/DSA-problems">data structures and algorithms</a>, <a href="https://github.com/kevinking1983/linuxos-and-bash-tuts">Linux and Bash</a>, <a href="https://github.com/kevinking1983/Docker-Tuts">Docker</a>, Node.js, MongoDB and TypeScript, and a small <a href="https://github.com/kevinking1983/basic-aws-proj">AWS project</a> with an EC2 setup script, backups to S3 and a health check. They are the foundations everything above is built on.</p>
+</article>
+<nav class="post-foot" aria-label="More writing">
+  <a href="../../blog/building-rationmart/">Previous: Building RationMart</a>
+  <a href="../../">Back to home</a>
+</nav>
 
-        <h3>Putting it together on AWS</h3>
-        <p><a href="https://github.com/kevinking1983/basic-aws-proj">basic-aws-proj</a> is where the Linux and cloud learning met. It has three bash scripts for an EC2 server: one sets the machine up, one reports a <strong>health check</strong> (CPU, memory, disk and running services), and one <strong>backs data up to S3</strong> with a timestamp and writes success or failure to a log:</p>
-        <pre><code>aws s3 sync $SOURCE_DIR s3://$BUCKET_NAME/backup-$TIMESTAMP --delete
-if [ $? -eq 0 ]; then
-    echo "Backup successful at $TIMESTAMP" >> $LOG_FILE
-else
-    echo "Backup FAILED at $TIMESTAMP" >> $LOG_FILE
-fi</code></pre>
-        <p>It's small, but it's the habit that matters later: automate the boring, important job, and always record whether it worked.</p>
-
-        <h2>2026: building products</h2>
-
-        <h3>Ledger, twice</h3>
-        <p><a href="https://github.com/kevinking1983/MERNproj">MERNproj</a> is a complete sign-up and sign-in app: React, Node/Express and MongoDB, with passwords hashed by bcrypt and logins carried in JWT tokens. The README explains it in plain English: a token is "a wristband at a festival".</p>
-        <p><a href="https://github.com/kevinking1983/reactnodeproj">reactnodeproj</a> is the same app with the database swapped out, and nothing else changed. Users live in a JSON file and every event goes into an append-only log. Its README explains the design choice: a structure has to be rewritten whole, while a history only ever gets appended to.</p>
-
-        <h3 id="scholarships">Scholarship Navigator (HackIIITD 2026)</h3>
-        <p>Built by our team, <strong>Twin Paradox</strong>, for HackIIITD 2026 at IIIT Delhi. Every year crores of rupees in scholarships go unclaimed, because the information is scattered across dozens of government portals and the forms are confusing. A student describes themselves once. The app then searches official portals, pulls out each scheme's amount, deadline, eligibility and documents, scores the match with ✓ reasons and ✗ blockers, and pre-fills the application.</p>
-        <figure><img class="zoom" src="/images/sn-results.webp" alt="Scholarship Navigator: matched scholarships with reasons and blockers" loading="lazy" width="1400" height="965"><figcaption>Results: each scheme with why you match and what blocks you. Click to enlarge.</figcaption></figure>
-        <p>The safety rules are enforced in code, not just written down:</p>
-        <ul>
-          <li><strong>Never submit.</strong> The agent fills forms but never clicks Submit or Pay, never creates accounts and never enters passwords or OTPs.</li>
-          <li><strong>Student data is sensitive</strong> under India's DPDP Act, 2023. Profiles are used in memory only, never written to disk or logs.</li>
-          <li><strong>An honest UI.</strong> Sample data is badged as sample, and extracted data links to its source with "verify on the official portal".</li>
-        </ul>
-        <figure><img class="zoom" src="/images/sn-architecture.webp" alt="Scholarship Navigator architecture: discover, filter, extract, match, pre-fill" loading="lazy" width="1400" height="665"><figcaption>The pipeline: discover → filter → extract → match → pre-fill.</figcaption></figure>
-        <p><a href="https://github.com/kevinking1983/scholarship-navigator">View the code ↗</a> · 22 offline tests, no network needed.</p>
-
-        <h3 id="operator">Autonomous Company Operator</h3>
-        <p>What if an AI agent could do a support associate's job and <em>prove</em> it did it right? The operator works for QuickBite, a fictional food-delivery company. Given a ticket like <em>"My Coke wasn't in the bag"</em>, it reads the company's own procedures, finds the order and the packing log in three separate back-office web apps, issues the refund, replies to the customer, and then checks independently that it all really happened.</p>
-        <figure><img class="zoom" src="/images/aco-run.webp" alt="Autonomous Company Operator: a single run with plan, actions and verification" loading="lazy" width="1400" height="972"><figcaption>One run: the plan, every action, and the verification evidence.</figcaption></figure>
-        <pre><code>Goal → Understand → Plan → Execute → Observe → Adapt → Verify → Complete</code></pre>
-        <ul>
-          <li><strong>A contract before acting.</strong> It writes down what success looks like. Then a separate verifier, which can't change anything, re-reads the records and checks each point with evidence.</li>
-          <li><strong>"Never pay twice"</strong> is checked in code, not left to the model.</li>
-          <li><strong>It asks for help</strong> when policy requires approval, and the wait survives hours and restarts.</li>
-          <li><strong>The company is data.</strong> Procedures, policies and permissions are files, so a new ticket type needs no new code.</li>
-          <li><strong>Engineering quality:</strong> typed Python with strict mypy, more than 200 tests, CI, and an append-only audit log behind every screen.</li>
-        </ul>
-        <p>I tested it hard, including under fault profiles where 15% of all web requests fail at random. The headline result: <strong>23 of 26 runs passed (88%), and 0 runs were unsafe.</strong> No run ever moved money where it shouldn't, or twice. When it couldn't get a ticket right, its own verifier refused to pass it and it handed the ticket to a person instead of claiming success. The README also lists the failures honestly, including the one time its verifier passed a run it shouldn't have, and why.</p>
-        <p><a href="https://github.com/kevinking1983/autonomous-company-operator">View the code ↗</a></p>
-
-        <h3>RationMart</h3>
-        <p>Everything above, at full scale: four apps, 198 database migrations, 31 edge functions and 1,557 commits in two months. It has its own write-up: <a href="/blog/building-rationmart/">Building RationMart →</a></p>
-
-        <h2>The thread through all of it</h2>
-        <p>Looking across the repos, the same ideas keep showing up, and they're the ones I'd bring to any team:</p>
-        <ol>
-          <li><strong>Write down what "done" means first.</strong> Specs, contracts and READMEs come before code.</li>
-          <li><strong>Verify, don't assume.</strong> Logs, tests, verifiers and CI.</li>
-          <li><strong>Put people in charge of anything that matters.</strong> Agents recommend and humans decide.</li>
-          <li><strong>Explain it plainly</strong>, so the next person can pick it up.</li>
-        </ol>
-
-        <nav class="post-nav">
-          <a href="/blog/building-rationmart/">← Building RationMart</a>
-          <a href="/">Back to home →</a>
-        </nav>
-      </div>
-    </article>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <span>© <span id="year">2026</span> Kudali Kevin Benson</span>
-      <span><a href="/">Home</a> · <a href="/blog/">Writing</a></span>
-    </div>
-  </footer>
-  <script src="/site.js" defer></script>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Kudali Kevin Benson, 2026</span>
+    <span><a href="mailto:kevinbenson.kudali@gmail.com">kevinbenson.kudali@gmail.com</a></span>
+    <span>Plain HTML and CSS on GitHub Pages. <a href="https://github.com/kevinking1983/kevinbenson.in">Source</a></span>
+  </div>
+</footer>
+<script src="../../site.js" defer></script>
 </body>
 </html>

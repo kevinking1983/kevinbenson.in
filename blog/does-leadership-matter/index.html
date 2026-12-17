@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Does leadership matter? Asking 1.8 million deliveries | Kevin Benson</title>
+<meta name="description" content="My B.Tech research under Dr. Sitakanta Panda, graded 10/10: measuring how much a captain&#x27;s decisions are worth in ODI cricket, and what it says about leadership in organisations.">
+<meta property="og:title" content="Does leadership matter? Asking 1.8 million deliveries | Kevin Benson">
+<meta property="og:description" content="My B.Tech research under Dr. Sitakanta Panda, graded 10/10: measuring how much a captain&#x27;s decisions are worth in ODI cricket, and what it says about leadership in organisations.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kevinbenson.in/blog/does-leadership-matter/">
+<link rel="canonical" href="https://kevinbenson.in/blog/does-leadership-matter/">
+<meta name="author" content="Kudali Kevin Benson">
+<meta name="theme-color" content="#F2F4F1">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../fonts/familjen-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../style.css">
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M6 23 C11 23 11 9 16 9 S21 23 26 23" fill="none" stroke="#3FBF9F" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="9" r="3.2" fill="#F0B429"/></svg>Kevin Benson</a>
+    <nav class="site-nav" aria-label="Main"><a href="../../blog/road-to-iit/">Story</a><a href="../../#work">Work</a><a href="../../blog/" aria-current="page">Writing</a><a href="https://github.com/kevinking1983">GitHub</a></nav>
+  </div>
+</header>
+<main id="main">
+<header class="post-head">
+  <div class="wrap">
+    <a class="crumb" href="../../blog/">Writing</a>
+    <h1>Does leadership matter? Asking 1.8 million deliveries</h1>
+    <p class="dek">The research project that was graded 10/10, and the bug that nearly sank it.</p>
+    <p class="meta">7 min read</p>
+  </div>
+</header>
+<article class="prose">
+  <p>Every organisation says leadership matters. Very few can say how much. For my B.Tech project under Dr. Sitakanta Panda, I set out to measure it, using a setting where every decision a leader makes is written down, ball by ball: one-day international cricket.</p>
+  <p>A cricket captain is a manager in public. He chooses who bowls and when, sets the batting order, and decides when to challenge an umpire's call. Each of those decisions has a before and an after you can count. The full title of the project was <em>Does Leadership Matter for an Organization's Performance? Evidence from ODI Cricket</em>.</p>
+
+  <div class="numbers">
+    <div><b>~1.8M</b><span>deliveries, from 3,019 match files (about 6 GB)</span></div>
+    <div><b>6,067</b><span>ODI innings, each scored on 12 dimensions</span></div>
+    <div><b>56,881</b><span>bowling changes tested one by one</span></div>
+    <div><b>10/10</b><span>final grade, with a 100-page report</span></div>
+  </div>
+
+  <h2>The bug that nearly sank it</h2>
+  <p>Before any statistics, the data had to line up. The match files name players one way; the player list I joined them to names them another. Initials, spellings and short forms all differ. When I first joined the two, the results looked plausible, which is exactly what made the problem dangerous: about <strong>66% of batter-versus-bowler matchups were silently failing to join</strong>. The analysis would have run happily on a third of the data.</p>
+  <p>I rebuilt the join as five tiers of matching, starting with exact names and moving to progressively looser rules, against a 17,385-row player list. That brought the failures down to about 0.1%. It is the part of the project I am proudest of, because nothing in the output would have told anyone it was wrong.</p>
+
+  <h2>How a decision is measured</h2>
+  <p>The core idea is simple. For every moment the captain intervenes, look at what was happening just before, and what happened just after.</p>
+  <p>Take a bowling change at over 25. I compare the three overs before it with the three overs from the change onwards, on five measures of the game's flow: runs per over, runs across the three overs, the share of dot balls, the share of boundaries, and wickets per over. The shift between the two windows is the effect of that decision. A change counts when a different bowler takes over at the same end, which in cricket means comparing an over with the one two before it, not the one just before.</p>
+  <p>I did that for all 56,881 bowling changes, and for 2,429 umpire reviews, then compared the averages across phases of the game, kinds of change, and winning and losing sides.</p>
+
+  <h2>What the data says</h2>
+  <ul>
+    <li><strong>About 79% of bowling changes are proactive:</strong> made by choice, not forced by a wicket.</li>
+    <li><strong>Proactive changes improve all five measures at once.</strong> Fewer runs, more dot balls, fewer boundaries, more wickets. Reactive changes, made after something has already gone wrong, worsen all five. The same act, a different outcome, depending on whether it was a decision or a reaction.</li>
+    <li><strong>Upheld reviews matter more than an average change:</strong> runs per over drop by 0.45 after an upheld review, against 0.14 after an average bowling change.</li>
+    <li><strong>Winning sides make better decisions:</strong> 20 of 21 captain-related measures favour winning innings.</li>
+    <li><strong>Leadership is about a quarter of performance.</strong> On average, about 27% of an innings' composite performance traces back to captain-dependent factors, ranging from roughly 17% to 38%.</li>
+    <li><strong>Most of a captain's value is in his decisions, not his own play:</strong> about 75% of the leadership effect comes from tactical choices rather than the captain's own runs and wickets.</li>
+  </ul>
+  <p>The results also passed some sanity checks a cricket fan would expect: the toss winner wins only about 49.9% of the time, and the death overs are far more expensive than the powerplay.</p>
+
+  <h2>Why it matters beyond cricket</h2>
+  <p>The report maps each finding to an organisational equivalent. A bowling change is a manager reassigning work. Proactive changes adding value is the case for leaders who adjust early, rather than only after a failure. Winning teams spreading the bowling more evenly is the "bus factor": teams that do not depend on one star are harder to break.</p>
+  <blockquote>Leadership shows up less in what the leader does personally and more in the quality and timing of the decisions they make for the team.</blockquote>
+  <p>That conclusion stayed with me. When I later led RationMart's build, I tried to work the same way: decide early, write the decision down, and let the team, people and AI agents alike, do the work well.</p>
+</article>
+<nav class="post-foot" aria-label="More writing">
+  <a href="../../blog/college-life/">Previous: A metallurgy student who kept building software</a>
+  <a href="../../blog/building-rationmart/">Next: Building RationMart</a>
+</nav>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Kudali Kevin Benson, 2026</span>
+    <span><a href="mailto:kevinbenson.kudali@gmail.com">kevinbenson.kudali@gmail.com</a></span>
+    <span>Plain HTML and CSS on GitHub Pages. <a href="https://github.com/kevinking1983/kevinbenson.in">Source</a></span>
+  </div>
+</footer>
+<script src="../../site.js" defer></script>
+</body>
+</html>
