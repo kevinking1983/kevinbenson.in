@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Building RationMart · Kevin Benson</title>
+  <meta name="description" content="How I planned and shipped RationMart, a grocery-delivery platform for India: 1,557 commits, four apps, and the rule that AI never decides.">
+  <meta property="og:title" content="Building RationMart">
+  <meta property="og:description" content="1,557 commits, four apps, and the rule that AI never decides.">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://kevinbenson.in/blog/building-rationmart/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><span class="brand-mark">KB</span>Kevin Benson</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/#work">Work</a>
+        <a href="/blog/" aria-current="page">Writing</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="article-head">
+      <div class="inner">
+        <a class="back" href="/blog/">← All writing</a>
+        <p class="eyebrow">Build log</p>
+        <h1>Building RationMart</h1>
+        <p class="dek">1,557 commits, four apps, one backend, and a rule I'd put above everything else: AI never decides. Here's how I planned it, built it and kept it safe to ship.</p>
+        <div class="byline"><span>Kevin Benson</span><span>December 2026</span><span>9 min read</span><span><a href="https://github.com/kevinking1983/rationmart">Code on GitHub ↗</a></span></div>
+      </div>
+    </header>
+
+    <article class="article">
+      <div class="inner">
+
+        <h2>The problem</h2>
+        <p>Most quick-commerce apps in India are built for a pack of chips in ten minutes. A middle-class household mostly shops differently. Once a month it buys the <strong>monthly ration</strong>: rice, dal, oil, atta, soap, detergent. It's a big, planned, price-sensitive order.</p>
+        <p>RationMart is built around that order: <strong>two-day delivery for the monthly ration</strong>, with daily needs delivered in minutes as a supporting service. The catalogue covers four departments: Grocery &amp; Kitchen, Snacks &amp; Drinks, Beauty &amp; Personal Care, and Household Essentials.</p>
+
+        <div class="big-numbers">
+          <div><b>1,557</b><span>commits, 16 Oct to 17 Dec 2026</span></div>
+          <div><b>198</b><span>database migrations</span></div>
+          <div><b>31</b><span>backend edge functions</span></div>
+        </div>
+
+        <h2>My role: architect, not typist</h2>
+        <p>I built RationMart by <strong>directing AI coding agents</strong> (Claude Code) the way a lead directs a team. My job was the part that decides whether a project succeeds:</p>
+        <ul>
+          <li><strong>Writing the specs:</strong> what each feature must do, for whom, and what "done" means.</li>
+          <li><strong>Setting the rules</strong> every builder follows, in a project <code>CLAUDE.md</code> and a "golden rules" document.</li>
+          <li><strong>Reviewing and testing every change</strong> before it was merged.</li>
+          <li><strong>Deciding scope:</strong> what ships now, what waits, and what we never build.</li>
+        </ul>
+        <p>The monthly commit count shows the pace once the plan was in place: <strong>205</strong> in October, <strong>742</strong> in November and <strong>610</strong> in the first half of December.</p>
+
+        <h2>What got built</h2>
+        <p>One monorepo holds four apps and everything they share:</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Part</th><th>What it is</th><th>Built with</th></tr></thead>
+            <tbody>
+              <tr><td>Customer app</td><td>Browse, cart, pay, track the rider live (iOS + Android)</td><td>Expo / React Native</td></tr>
+              <tr><td>Rider app</td><td>Delivery partners go online, pick up orders, share live location</td><td>Expo / React Native</td></tr>
+              <tr><td>Website</td><td>The customer shop in the browser</td><td>Next.js + Tailwind</td></tr>
+              <tr><td>Console 1</td><td>Staff panel for stock, catalogue, orders and people</td><td>Next.js, private network only</td></tr>
+              <tr><td>Backend</td><td>Database, login by phone OTP, storage, realtime, 31 edge functions</td><td>Supabase: Postgres + PostGIS</td></tr>
+              <tr><td>Analytics</td><td>A warehouse with tested models and a morning summary</td><td>Snowflake, dbt, n8n</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Payments run through Cashfree (UPI first) with Razorpay as a switchable backup. OTP texts go through MSG91, and maps come from Ola Maps. One small decision that prevents a whole class of bugs: <strong>all money is stored as whole paise</strong>, never as decimals.</p>
+
+        <h3>A feature, start to finish: the family cart</h3>
+        <p>Families shop together, so we built a shared list. Everyone at home adds items with a note, and one person, the payer, reviews the list and pays. Invite links travel over WhatsApp, only a hash of each invite code is stored, and the payer can cancel every link at once. The decision, the data model and the screens were planned in that order and written down before any code.</p>
+        <p>Just as important was what I chose <em>not</em> to build. A society or apartment group-buying feature was proposed and rejected, because pooling neighbours' orders creates disputes between people. Saying no to features is part of planning.</p>
+
+        <h2>The rule: AI never decides</h2>
+        <p>This is the company rule I'm proudest of, and it sits at the top of the codebase's instructions:</p>
+        <blockquote><p>AI recommends and serves. People decide.</p></blockquote>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>AI may…</th><th>Examples</th></tr></thead>
+            <tbody>
+              <tr><td>Serve straight away</td><td>Search results, delivery estimates, product text, translations, forecasts, draft replies</td></tr>
+              <tr><td>Recommend only</td><td>Refunds, stock entries, supplier orders, prices, blocking an account. Each waits for a person to accept, edit or reject it</td></tr>
+              <tr><td>Never</td><td>Apply its own output to money, stock, orders, prices, accounts or people</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>It's enforced in the database, not just written down. AI features run under their own database role that can <strong>read, and write only to a recommendations table</strong>. When a person accepts a suggestion, the normal human action runs and is logged under that person's name. Every AI feature starts switched off until an admin turns it on, and every suggestion is labelled as AI on screen.</p>
+
+        <h2>Shipping safely</h2>
+        <ul>
+          <li><strong>Two branches.</strong> <code>main</code> is where everything is merged and tested. <code>production</code> only moves forward, and only when a release is approved.</li>
+          <li><strong>Quality gates on every change.</strong> CI type-checks every workspace, runs the tests, lints and builds the apps, type-checks the edge functions, and applies all 198 migrations plus a smoke test to a real Postgres database.</li>
+          <li><strong>A test system that needs no paid accounts.</strong> A mock payment gateway imitates Razorpay's API, with OpenStreetMap for maps, ntfy for push and a simulated rider, so anyone can run the whole platform locally for free.</li>
+          <li><strong>Portable CI.</strong> The same pipeline is also ported to GitLab CI/CD.</li>
+          <li><strong>Runbooks.</strong> Start, stop, status, backup, restore and update are one command each, and each is documented.</li>
+        </ul>
+
+        <h2>Data and AI, the careful way</h2>
+        <p>The analytics side copies business data, without personal details, into a <strong>Snowflake</strong> warehouse. <strong>dbt</strong> models and tests turn it into clean tables, a read-only API serves it, and an <strong>n8n</strong> workflow sends a morning summary with a health alert.</p>
+        <p>For AI models there's a workshop that runs on a single PC. A <strong>digital twin</strong> simulates the business with "planted truths", known answers hidden in the data, so every model can be scored against something real. A <strong>bake-off</strong> fine-tunes candidate models and keeps the <em>smallest</em> one that reaches each target.</p>
+
+        <h2>Walk through the repo</h2>
+        <pre><code>apps/mobile        customer app (Expo, iOS + Android)
+apps/rider         delivery partner app
+apps/web           customer website (Next.js)
+apps/admin         Console 1, the staff panel
+packages/shared    brand theme, pricing, types
+packages/api       data layer shared by every app
+supabase/          schema, security rules, 31 edge functions, smoke test
+infra/opensource   free test stack: mock payments, push, rider simulator
+analytics/         Snowflake + dbt + read-only API + n8n
+ai/                digital twin, model workshop, fine-tuning bake-off
+docs/              runbook, golden rules, design system, research</code></pre>
+        <p>Good places to start: the <a href="https://github.com/kevinking1983/rationmart#readme">README</a>, the <a href="https://github.com/kevinking1983/rationmart/blob/main/docs/golden-rules.md">golden rules</a>, the <a href="https://github.com/kevinking1983/rationmart/blob/main/docs/family-cart.md">family cart design</a> and the <a href="https://github.com/kevinking1983/rationmart/blob/main/docs/RUNBOOK.md">runbook</a>.</p>
+
+        <h2>What I learned</h2>
+        <ol>
+          <li><strong>The plan is the product.</strong> With AI agents writing code, the quality of the specs and rules decides the quality of the software.</li>
+          <li><strong>Rules beat reminders.</strong> A rule written once, which every builder reads first, prevents the same mistake a hundred times.</li>
+          <li><strong>Make testing free.</strong> If anyone can run the whole system locally without keys or bills, it actually gets tested.</li>
+          <li><strong>Put people in charge of anything that matters,</strong> and enforce it in the system, not in a slide.</li>
+        </ol>
+
+        <nav class="post-nav">
+          <a href="/blog/jee-advanced/">← Cracking JEE Advanced</a>
+          <a href="/blog/github-walkthrough/">Next: My GitHub, walked through →</a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Kudali Kevin Benson</span>
+      <span><a href="/">Home</a> · <a href="/blog/">Writing</a></span>
+    </div>
+  </footer>
+  <script src="/site.js" defer></script>
+</body>
+</html>

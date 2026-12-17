@@ -3,116 +3,258 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kevin Benson</title>
-  <meta name="description" content="Kevin Benson: about me and a gallery of my photographs.">
+  <title>Kevin Benson: engineer, builder, IIT Bhubaneswar</title>
+  <meta name="description" content="Kudali Kevin Benson: IIT Bhubaneswar engineer who plans, builds and ships real products. Projects, writing and the story so far.">
   <meta property="og:title" content="Kevin Benson">
-  <meta property="og:description" content="About me and a gallery of my photographs.">
+  <meta property="og:description" content="IIT Bhubaneswar engineer who plans, builds and ships real products.">
   <meta property="og:url" content="https://kevinbenson.in/">
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://kevinbenson.in/">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <a class="brand" href="#top">Kevin Benson</a>
-    <nav aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <div class="wrap">
+      <a class="brand" href="/"><span class="brand-mark">KB</span>Kevin Benson</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#about" class="hide-sm">About</a>
+        <a href="#work">Work</a>
+        <a href="#journey" class="hide-sm">Journey</a>
+        <a href="/blog/">Writing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
   <main id="main">
-    <!-- ============ HERO ============ -->
-    <section class="hero" id="top">
-      <p class="eyebrow">Hello, I'm</p>
-      <h1>Kevin Benson</h1>
-      <!-- EDIT ME: one short line about who you are -->
-      <p class="lede">I take photographs of the places and moments I don't want to forget.</p>
-      <a class="button" href="#gallery">See the gallery</a>
-    </section>
 
-    <!-- ============ ABOUT ============ -->
-    <section class="about" id="about">
-      <h2>About</h2>
-      <!-- EDIT ME: replace these two paragraphs with your own words -->
-      <p>This is a short introduction. Say who you are, what you do, and what you like to photograph.</p>
-      <p>A second paragraph can cover what you're working on now, or the camera you carry.</p>
-    </section>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">IIT Bhubaneswar · B.Tech 2022–2026</p>
+          <h1>I plan it,<br>build it, and <em>ship it.</em></h1>
+          <p class="lede">I'm Kevin Benson. I take a messy, real-world problem, write down exactly what "done" means, and keep going until it runs for real people. Most recently that was RationMart, a grocery-delivery platform for India that I architected and led end to end.</p>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="#work">See my work →</a>
+            <a class="btn btn-ghost" href="/blog/">Read my story</a>
+          </div>
+        </div>
 
-    <!-- ============ GALLERY ============ -->
-    <section class="gallery-section" id="gallery">
-      <h2>Gallery</h2>
-      <p class="hint">Click a photo to see it larger.</p>
+        <aside class="id-card" aria-label="At a glance">
+          <dl>
+            <div><dt>Now</dt><dd class="live">Building RationMart</dd></div>
+            <div><dt>Studied</dt><dd>B.Tech, IIT Bhubaneswar<br>after clearing JEE Advanced</dd></div>
+            <div><dt>Research</dt><dd>Project under Dr. Sitakanta Panda, graded 10/10</dd></div>
+            <div><dt>Good at</dt><dd>Turning ideas into plans, plans into shipped software</dd></div>
+          </dl>
+        </aside>
+      </div>
 
-      <!--
-        HOW TO ADD A PHOTO
-        1. Put the photo in the "photos" folder (about 1600px wide, under 500 KB).
-        2. Copy one <figure> block below and change:
-             src  = the file name
-             alt  = a short description of the photo (for screen readers)
-             figcaption = the caption people see
-      -->
-      <div class="gallery">
-        <figure>
-          <img src="photos/sample-1.svg" alt="Sample photo 1" loading="lazy" width="1200" height="900">
-          <figcaption>Sample photo: replace me</figcaption>
-        </figure>
-        <figure>
-          <img src="photos/sample-2.svg" alt="Sample photo 2" loading="lazy" width="900" height="1200">
-          <figcaption>Sample photo: replace me</figcaption>
-        </figure>
-        <figure>
-          <img src="photos/sample-3.svg" alt="Sample photo 3" loading="lazy" width="1200" height="900">
-          <figcaption>Sample photo: replace me</figcaption>
-        </figure>
-        <figure>
-          <img src="photos/sample-4.svg" alt="Sample photo 4" loading="lazy" width="1200" height="900">
-          <figcaption>Sample photo: replace me</figcaption>
-        </figure>
-        <figure>
-          <img src="photos/sample-5.svg" alt="Sample photo 5" loading="lazy" width="900" height="1200">
-          <figcaption>Sample photo: replace me</figcaption>
-        </figure>
-        <figure>
-          <img src="photos/sample-6.svg" alt="Sample photo 6" loading="lazy" width="1200" height="900">
-          <figcaption>Sample photo: replace me</figcaption>
-        </figure>
+      <div class="wrap" style="margin-top:4rem">
+        <div class="stats reveal">
+          <div class="stat"><b>1,557</b><span>commits on RationMart in two months</span></div>
+          <div class="stat"><b>4</b><span>apps shipped from one codebase</span></div>
+          <div class="stat"><b>5</b><span>Oracle certifications</span></div>
+          <div class="stat"><b>10/10</b><span>grade on my IIT research project</span></div>
+        </div>
       </div>
     </section>
 
-    <!-- ============ CONTACT ============ -->
-    <section class="contact" id="contact">
-      <h2>Contact</h2>
-      <!-- EDIT ME: add your real links, or delete the ones you don't use -->
-      <p>Want to say hello? Find me here:</p>
-      <ul class="links">
-        <li><a href="https://github.com/kevinking1983">GitHub</a></li>
-        <!-- <li><a href="mailto:you@example.com">Email</a></li> -->
-        <!-- <li><a href="https://instagram.com/yourname">Instagram</a></li> -->
-        <!-- <li><a href="https://www.linkedin.com/in/yourname">LinkedIn</a></li> -->
-      </ul>
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section section-alt" id="about">
+      <div class="wrap about-grid">
+        <div class="reveal">
+          <p class="eyebrow">About</p>
+          <p class="big">I got into IIT by learning to work steadily for a very long time. I still work the same way.</p>
+        </div>
+        <div class="reveal">
+          <p>My full name is Kudali Kevin Benson. I grew up loving mathematics; I scored 296 out of 300 in Intermediate maths. That love carried me through JEE Advanced, one of the hardest entrance exams in the world, and into IIT Bhubaneswar in 2022.</p>
+          <p>At IIT I did a research project under Dr. Sitakanta Panda that was graded 10/10, and I joined the FEBS (Finance, Economics and Business) club, because I wanted to understand how businesses actually run, not just how code runs.</p>
+          <p>Outside class I taught myself the modern stack one repository at a time: JavaScript, Node, Docker, Linux and bash, MongoDB, TypeScript and AWS. Then I started building real things with it: hackathon entries, an AI agent that does verified support work, and RationMart.</p>
+          <p>What I enjoy most is the part between the idea and the shipped product: writing the plan, setting the rules, sequencing the work, testing it properly, and getting it into people's hands.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== INTERESTS ===================== -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">What I'm into</p>
+          <h2>Interests</h2>
+        </div>
+        <div class="cards-5">
+          <div class="mini reveal"><div class="glyph">∑</div><h3>Maths &amp; problem solving</h3><p>Where it all started. I still practise algorithms: graphs, trees, sorting and sliding windows.</p></div>
+          <div class="mini reveal"><div class="glyph">▤</div><h3>Planning &amp; running projects</h3><p>Specs, golden rules, release branches and runbooks: the work that makes building predictable.</p></div>
+          <div class="mini reveal"><div class="glyph">$_</div><h3>Linux, containers &amp; cloud</h3><p>Bash scripting, Docker from VMs to Compose, and AWS EC2 and S3 automation.</p></div>
+          <div class="mini reveal"><div class="glyph">◎</div><h3>AI, used responsibly</h3><p>Agents that recommend and verify, with people making the final call.</p></div>
+          <div class="mini reveal"><div class="glyph">₹</div><h3>Finance &amp; business</h3><p>FEBS club at IIT, plus Oracle ERP and EPM process certifications.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WORK ===================== -->
+    <section class="section section-alt" id="work">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Selected work</p>
+          <h2>Things I've built</h2>
+          <p>Every project here is public on GitHub. The write-ups walk through how each one works.</p>
+        </div>
+
+        <article class="feature reveal">
+          <div>
+            <p class="tag">Flagship · Oct 2026 – now</p>
+            <h3>RationMart</h3>
+            <p>Grocery delivery for India, built around the monthly ration of the middle-class household, with two-day delivery and daily needs in minutes. I architected it and led the build by directing AI coding agents: I wrote the specs and the rules they follow, and reviewed and tested every change.</p>
+            <ul class="chips" aria-label="Tech used">
+              <li>Expo / React Native</li><li>Next.js</li><li>Supabase · Postgres · PostGIS</li><li>Edge functions</li><li>Snowflake · dbt</li><li>n8n</li><li>GitHub &amp; GitLab CI</li>
+            </ul>
+            <div class="links">
+              <a class="btn btn-dark" href="/blog/building-rationmart/">Read the story →</a>
+              <a class="btn btn-ghost" href="https://github.com/kevinking1983/rationmart">View on GitHub</a>
+            </div>
+          </div>
+          <div class="feature-panel">
+            <div><b>1,557</b><span>commits, 16 Oct to 17 Dec 2026</span></div>
+            <div><b>4</b><span>apps: customer app, rider app, website, staff console</span></div>
+            <div><b>198</b><span>database migrations</span></div>
+            <div><b>31</b><span>backend edge functions</span></div>
+          </div>
+        </article>
+
+        <div class="proj-grid">
+          <article class="proj reveal">
+            <div class="shot"><img class="zoom" src="/images/aco-overview.webp" alt="Autonomous Company Operator: dashboard overview" loading="lazy" width="1400" height="1210"></div>
+            <div class="body">
+              <span class="meta">AI agent · Python · Oct 2026</span>
+              <h3>Autonomous Company Operator</h3>
+              <p>An "AI employee" that takes a support ticket such as <em>"my Coke wasn't in the bag"</em>, follows the company's own procedures in real web apps, asks a human when policy says so, and then <strong>independently checks</strong> the outcome. More than 200 tests and a "never pay twice" safety check.</p>
+              <div class="more"><a href="/blog/github-walkthrough/#operator">How it works</a><a href="https://github.com/kevinking1983/autonomous-company-operator">GitHub ↗</a></div>
+            </div>
+          </article>
+          <article class="proj reveal">
+            <div class="shot"><img class="zoom" src="/images/sn-results.webp" alt="Scholarship Navigator: matched scholarships with reasons" loading="lazy" width="1400" height="965"></div>
+            <div class="body">
+              <span class="meta">Hackathon · HackIIITD 2026</span>
+              <h3>Scholarship Navigator</h3>
+              <p>Crores of rupees in scholarships go unclaimed every year. Our team, Twin Paradox, built an app that finds the schemes a student qualifies for, explains why, and pre-fills the forms, but <strong>never presses Submit</strong>. 22 offline tests.</p>
+              <div class="more"><a href="/blog/github-walkthrough/#scholarships">How it works</a><a href="https://github.com/kevinking1983/scholarship-navigator">GitHub ↗</a></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="repo-list reveal">
+          <a class="repo" href="https://github.com/kevinking1983/MERNproj"><b>MERNproj · Ledger</b><span>Full MERN sign-up and login with bcrypt and JWT</span></a>
+          <a class="repo" href="https://github.com/kevinking1983/reactnodeproj"><b>reactnodeproj · Ledger v2</b><span>Same app, database swapped for files and an append-only log</span></a>
+          <a class="repo" href="https://github.com/kevinking1983/basic-aws-proj"><b>basic-aws-proj</b><span>EC2 setup, health checks and automatic S3 backups in bash</span></a>
+          <a class="repo" href="https://github.com/kevinking1983/Docker-Tuts"><b>Docker-Tuts</b><span>From virtual machines to multi-container Compose</span></a>
+          <a class="repo" href="https://github.com/kevinking1983/JS-projects"><b>JS-projects</b><span>28 data-structure and algorithm solutions, plus a quiz app</span></a>
+          <a class="repo" href="https://github.com/kevinking1983/linuxos-and-bash-tuts"><b>linuxos-and-bash-tuts</b><span>Linux command line and bash scripting notes</span></a>
+        </div>
+        <p style="margin-top:1.5rem"><a href="/blog/github-walkthrough/">Walk through all of my GitHub →</a></p>
+      </div>
+    </section>
+
+    <!-- ===================== JOURNEY ===================== -->
+    <section class="section" id="journey">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">The story so far</p>
+          <h2>Journey</h2>
+        </div>
+        <ol class="timeline">
+          <li class="reveal"><span class="when">2021</span><div class="what"><h3>Intermediate: 91.2%, maths 296/300</h3><p>Finished school through the pandemic years while preparing for JEE.</p></div></li>
+          <li class="reveal big"><span class="when">2022</span><div class="what"><h3>Cleared JEE Advanced, joined IIT Bhubaneswar</h3><p>Two exams, years of preparation, one seat. <a href="/blog/jee-advanced/">Read the story</a></p></div></li>
+          <li class="reveal big"><span class="when">2022–26</span><div class="what"><h3>Research project under Dr. Sitakanta Panda: 10/10</h3><p>At IIT Bhubaneswar, alongside the FEBS (Finance, Economics and Business) club.</p><!-- EDIT ME: add the research topic in one line --></div></li>
+          <li class="reveal"><span class="when">2024</span><div class="what"><h3>Started coding seriously</h3><p>DSA problems and JavaScript fundamentals, all pushed to GitHub.</p></div></li>
+          <li class="reveal"><span class="when">2025</span><div class="what"><h3>Taught myself the stack</h3><p>Node, Docker, Linux and bash, MongoDB, TypeScript and AWS, finishing with automated EC2 and S3 backups.</p></div></li>
+          <li class="reveal"><span class="when">Aug 2026</span><div class="what"><h3>Smart India Hackathon: WeatherGPT (team)</h3><p>A multilingual, voice-enabled weather assistant that turns forecasts into plain advice for farmers, fishermen and flood-prone communities.</p></div></li>
+          <li class="reveal"><span class="when">Sep–Oct 2026</span><div class="what"><h3>Ledger, Scholarship Navigator, Autonomous Company Operator</h3><p>From a clean auth app to a hackathon entry to an AI agent that verifies its own work.</p></div></li>
+          <li class="reveal big"><span class="when">Oct 2026 →</span><div class="what"><h3>RationMart</h3><p>Four apps, 1,557 commits, and a company rule I care about: AI never decides. <a href="/blog/building-rationmart/">Read the story</a></p></div></li>
+          <li class="reveal"><span class="when">Dec 2026</span><div class="what"><h3>Five Oracle certifications</h3><p>Cloud infrastructure, agentic AI, ERP and EPM.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== WRITING ===================== -->
+    <section class="section section-alt" id="writing">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Writing</p>
+          <h2>From the blog</h2>
+        </div>
+        <div class="posts">
+          <a class="post-card reveal" href="/blog/jee-advanced/">
+            <span class="kicker">Story</span>
+            <h3>Cracking JEE Advanced</h3>
+            <p>What preparing for one of the world's toughest exams taught me, and how I still use it every day.</p>
+            <span class="read">Read →</span>
+          </a>
+          <a class="post-card reveal" href="/blog/building-rationmart/">
+            <span class="kicker">Build log</span>
+            <h3>Building RationMart</h3>
+            <p>1,557 commits, four apps, and the rule that AI never decides. How I planned and shipped it.</p>
+            <span class="read">Read →</span>
+          </a>
+          <a class="post-card reveal" href="/blog/github-walkthrough/">
+            <span class="kicker">Walkthrough</span>
+            <h3>My GitHub, walked through</h3>
+            <p>From DSA problems in 2024 to production systems in 2026, repo by repo.</p>
+            <span class="read">Read →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CERTIFICATIONS ===================== -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Credentials</p>
+          <h2>Certifications</h2>
+        </div>
+        <ul class="certs reveal">
+          <li><span>Oracle Cloud Infrastructure Architect Associate<small>Oracle · 2026</small></span></li>
+          <li><span>Oracle Agentic AI Foundations Associate<small>Oracle · 2026</small></span></li>
+          <li><span>AI Agent Studio for Fusion Applications Foundations Associate<small>Oracle · 2026</small></span></li>
+          <li><span>Fusion Cloud ERP Process Essentials<small>Oracle · 2026</small></span></li>
+          <li><span>Cloud Applications EPM Process Essentials<small>Oracle · 2026</small></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section section-alt" id="contact">
+      <div class="wrap contact-card reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's build something.</h2>
+        <p>I'm open to roles where I can plan and ship real products. The quickest way to see how I work is my GitHub.</p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="https://github.com/kevinking1983">GitHub ↗</a>
+          <!-- EDIT ME: add your email and LinkedIn, then remove the comment marks around them
+          <a class="btn btn-ghost" href="mailto:you@example.com">Email</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/your-name">LinkedIn ↗</a>
+          -->
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>© <span id="year">2026</span> Kevin Benson</p>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Kudali Kevin Benson</span>
+      <span><a href="/blog/">Writing</a> · <a href="https://github.com/kevinking1983/kevinbenson.in">Source of this site</a></span>
+    </div>
   </footer>
 
-  <!-- Full-size photo viewer (opened by gallery.js) -->
-  <dialog class="lightbox" aria-label="Photo viewer" tabindex="-1">
-    <button class="lb-close" type="button" aria-label="Close">×</button>
-    <button class="lb-prev" type="button" aria-label="Previous photo">‹</button>
-    <figure>
-      <img alt="">
-      <figcaption></figcaption>
-    </figure>
-    <button class="lb-next" type="button" aria-label="Next photo">›</button>
-  </dialog>
-
-  <script src="gallery.js" defer></script>
+  <script src="/site.js" defer></script>
 </body>
 </html>

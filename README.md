@@ -4,23 +4,32 @@ Source for my personal website, hosted free on GitHub Pages at **https://kevinbe
 
 ## What's in here
 
-| File | What it is |
+| Path | What it is |
 |---|---|
-| `index.html` | The whole page: intro, about, gallery, contact |
-| `style.css` | Colours, fonts and layout |
-| `gallery.js` | Opens photos full-screen when clicked |
-| `photos/` | Gallery photos |
-| `404.html` | Shown when someone visits a page that doesn't exist |
-| `CNAME` | Tells GitHub Pages to use the domain `kevinbenson.in`. Don't delete it |
-| `.nojekyll` | Tells GitHub to publish the files as they are, with no build step |
+| `index.html` | Home: intro, stats, about, interests, projects, journey, writing, certifications, contact |
+| `blog/index.html` | The list of posts |
+| `blog/jee-advanced/` | Post: Cracking JEE Advanced |
+| `blog/building-rationmart/` | Post: Building RationMart |
+| `blog/github-walkthrough/` | Post: My GitHub, walked through |
+| `style.css` | Every colour, font and layout rule (colours are at the top) |
+| `site.js` | Click-to-enlarge images, fade-in on scroll, footer year |
+| `images/` | Project screenshots (WebP, each under 110 KB) |
+| `404.html` | Shown for pages that don't exist |
+| `CNAME` | Tells GitHub Pages to use `kevinbenson.in`. Don't delete it |
+| `.nojekyll` | Publish the files as they are, with no build step |
 
-## Editing the site
+## Editing
 
-Look for `EDIT ME` comments in `index.html`. Change the text, commit, and the live site updates in about a minute.
+Search for `EDIT ME` comments to find text that still needs your input (research topic, email, LinkedIn, personal JEE details).
+Edit a file on GitHub, commit, and the live site updates in about a minute.
 
-## Adding a photo
+## Adding a blog post
 
-1. Resize it to about **1600 px wide** and keep it **under 500 KB**. A free tool like https://squoosh.app works well.
-2. Put it in `photos/`.
-3. In `index.html`, copy one `<figure>` block in the gallery and change `src`, `alt` and the caption.
-4. Delete the `sample-*.svg` blocks once you have your own photos.
+1. Copy one folder in `blog/` (e.g. `blog/jee-advanced/`) to a new name.
+2. Change the title, description and text in its `index.html`.
+3. Add a card for it in `blog/index.html` and in the "From the blog" section of `index.html`.
+
+## Adding an image
+
+Resize to about 1400 px wide, save as WebP or JPG under ~200 KB (https://squoosh.app works well), put it in `images/`, and use
+`<img class="zoom" src="/images/name.webp" alt="what it shows" loading="lazy">` so it can be clicked to enlarge.
