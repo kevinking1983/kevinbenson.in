@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kevin Benson</title>
+  <meta name="description" content="Kevin Benson: about me and a gallery of my photographs.">
+  <meta property="og:title" content="Kevin Benson">
+  <meta property="og:description" content="About me and a gallery of my photographs.">
+  <meta property="og:url" content="https://kevinbenson.in/">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://kevinbenson.in/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top">Kevin Benson</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1>Kevin Benson</h1>
+      <!-- EDIT ME: one short line about who you are -->
+      <p class="lede">I take photographs of the places and moments I don't want to forget.</p>
+      <a class="button" href="#gallery">See the gallery</a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <h2>About</h2>
+      <!-- EDIT ME: replace these two paragraphs with your own words -->
+      <p>This is a short introduction. Say who you are, what you do, and what you like to photograph.</p>
+      <p>A second paragraph can cover what you're working on now, or the camera you carry.</p>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="gallery-section" id="gallery">
+      <h2>Gallery</h2>
+      <p class="hint">Click a photo to see it larger.</p>
+
+      <!--
+        HOW TO ADD A PHOTO
+        1. Put the photo in the "photos" folder (about 1600px wide, under 500 KB).
+        2. Copy one <figure> block below and change:
+             src  = the file name
+             alt  = a short description of the photo (for screen readers)
+             figcaption = the caption people see
+      -->
+      <div class="gallery">
+        <figure>
+          <img src="photos/sample-1.svg" alt="Sample photo 1" loading="lazy" width="1200" height="900">
+          <figcaption>Sample photo: replace me</figcaption>
+        </figure>
+        <figure>
+          <img src="photos/sample-2.svg" alt="Sample photo 2" loading="lazy" width="900" height="1200">
+          <figcaption>Sample photo: replace me</figcaption>
+        </figure>
+        <figure>
+          <img src="photos/sample-3.svg" alt="Sample photo 3" loading="lazy" width="1200" height="900">
+          <figcaption>Sample photo: replace me</figcaption>
+        </figure>
+        <figure>
+          <img src="photos/sample-4.svg" alt="Sample photo 4" loading="lazy" width="1200" height="900">
+          <figcaption>Sample photo: replace me</figcaption>
+        </figure>
+        <figure>
+          <img src="photos/sample-5.svg" alt="Sample photo 5" loading="lazy" width="900" height="1200">
+          <figcaption>Sample photo: replace me</figcaption>
+        </figure>
+        <figure>
+          <img src="photos/sample-6.svg" alt="Sample photo 6" loading="lazy" width="1200" height="900">
+          <figcaption>Sample photo: replace me</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <h2>Contact</h2>
+      <!-- EDIT ME: add your real links, or delete the ones you don't use -->
+      <p>Want to say hello? Find me here:</p>
+      <ul class="links">
+        <li><a href="https://github.com/kevinking1983">GitHub</a></li>
+        <!-- <li><a href="mailto:you@example.com">Email</a></li> -->
+        <!-- <li><a href="https://instagram.com/yourname">Instagram</a></li> -->
+        <!-- <li><a href="https://www.linkedin.com/in/yourname">LinkedIn</a></li> -->
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> Kevin Benson</p>
+  </footer>
+
+  <!-- Full-size photo viewer (opened by gallery.js) -->
+  <dialog class="lightbox" aria-label="Photo viewer" tabindex="-1">
+    <button class="lb-close" type="button" aria-label="Close">×</button>
+    <button class="lb-prev" type="button" aria-label="Previous photo">‹</button>
+    <figure>
+      <img alt="">
+      <figcaption></figcaption>
+    </figure>
+    <button class="lb-next" type="button" aria-label="Next photo">›</button>
+  </dialog>
+
+  <script src="gallery.js" defer></script>
+</body>
+</html>
