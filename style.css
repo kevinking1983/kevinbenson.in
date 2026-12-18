@@ -93,6 +93,10 @@ a:hover { color: var(--route); }
   max-width: 17ch;
   text-wrap: balance;
 }
+.hero h1 .hello { display: block; color: var(--route); }
+.hero h1:has(.hello) { font-size: clamp(2.3rem, 4.3vw, 3.4rem); max-width: none; line-height: 1.06; }
+.hero h1 .line { display: block; }
+@media (min-width: 761px) { .hero h1 .line { white-space: nowrap; } }
 .hero .lede { font-family: var(--serif); font-size: 1.35rem; line-height: 1.5; max-width: 54ch; margin: 0; color: var(--ink); }
 .hero .lede + .lede { margin-top: .9rem; color: var(--muted); font-size: 1.15rem; }
 
