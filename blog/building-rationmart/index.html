@@ -38,7 +38,7 @@
   <div class="wrap">
     <a class="crumb" href="../../blog/">Writing</a>
     <h1>Building RationMart</h1>
-    <p class="dek">From the first conversation with the owner to a platform the staff could use.</p>
+    <p class="dek">From the first conversation with the owner to a working platform.</p>
     <p class="meta">8 min read</p>
   </div>
 </header>
@@ -53,10 +53,10 @@
   </div>
 
   <h2>Start with the business, not the code</h2>
-  <p>Before writing anything, I sat with the owner to understand how a grocery business actually runs: how an order travels from a phone to a doorstep, where money and stock can go wrong, and what the staff need on a busy morning. Some questions were not mine to answer, so they went to the people who could. Tax and invoicing questions went to the chartered accountant, and terms and customer policies to the lawyer. I turned their answers into specifications, and kept every open question in one list, each with its owner, until it was decided.</p>
+  <p>Before writing anything, I sat with the owner to understand how a grocery business actually runs: how an order travels from a phone to a doorstep, where money and stock can go wrong, and what the people running it need on a busy morning. Some questions were not mine to answer, so they went to the people who could. Tax and invoicing questions went to the chartered accountant, and terms and customer policies to the lawyer. I turned their answers into specifications, and kept every open question in one list, each with its owner, until it was decided.</p>
 
   <h2>Fast, with AI coding agents</h2>
-  <p>I built RationMart with AI coding agents doing much of the typing, and me doing the deciding. With clear specifications, the first working versions of all four apps were running on the first day of commits. The next two months were about making them right: the staff and I used the system, and what we found became fixes and features.</p>
+  <p>I built RationMart with AI coding agents doing much of the typing, and me doing the deciding. With clear specifications, the first working versions of all four apps were running on the first day of commits. The next two months were about making them right: I used the system myself, and what I found became fixes and features.</p>
   <p>Agents are fast, and they also repeat mistakes with total confidence. So I wrote rules they must follow above any instruction: a set of golden rules, a project guide that every agent reads first, and step-by-step skills for risky jobs like changing the database. Every time an agent repeated a mistake, the rule that would have stopped it was added.</p>
   <div class="evidence">
     <p>See it in the code:</p>
@@ -68,7 +68,7 @@
   </div>
 
   <h2>AI suggests, people decide</h2>
-  <p>RationMart uses AI in daily work: demand forecasts and buying suggestions for the staff, draft replies for customer support, and a shopping assistant for customers. One company rule sits over all of it. AI can suggest, but anything that changes money, stock, orders or accounts waits for a person to accept, edit or reject it, and is recorded under that person's name. The AI's own database login can only write suggestions, so the rule is enforced by the system, not just written down.</p>
+  <p>RationMart uses AI in daily work: demand forecasts and buying suggestions for the people running the store, draft replies for customer support, and a shopping assistant for customers. One company rule sits over all of it. AI can suggest, but anything that changes money, stock, orders or accounts waits for a person to accept, edit or reject it, and is recorded under that person's name. The AI's own database login can only write suggestions, so the rule is enforced by the system, not just written down.</p>
 
   <h2>Built to be run by someone else</h2>
   <p>Software that only its author can run is a liability for a small business. So the platform takes encrypted backups every hour, has a written restore procedure, checks itself every ten minutes and restarts whatever has stopped, and comes with playbooks for the failures most likely to happen: the site going down, payments failing, and login codes not arriving.</p>
