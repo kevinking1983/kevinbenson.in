@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Building RationMart | Kevin Benson</title>
-<meta name="description" content="How I designed and built RationMart, a grocery delivery platform for a Hyderabad business: discovery, four apps on one backend, AI coding agents under strict rules, and a Snowflake warehouse.">
+<meta name="description" content="How I designed and built RationMart, a grocery delivery platform for a Hyderabad business: discovery, four apps on one backend, clear engineering rules, and a Snowflake warehouse.">
 <meta property="og:title" content="Building RationMart | Kevin Benson">
-<meta property="og:description" content="How I designed and built RationMart, a grocery delivery platform for a Hyderabad business: discovery, four apps on one backend, AI coding agents under strict rules, and a Snowflake warehouse.">
+<meta property="og:description" content="How I designed and built RationMart, a grocery delivery platform for a Hyderabad business: discovery, four apps on one backend, clear engineering rules, and a Snowflake warehouse.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://kevinbenson.in/blog/building-rationmart/">
 <meta property="og:image" content="https://kevinbenson.in/images/social-card.jpg">
@@ -55,15 +55,15 @@
   <h2>Start with the business, not the code</h2>
   <p>Before writing anything, I sat with the owner to understand how a grocery business actually runs: how an order travels from a phone to a doorstep, where money and stock can go wrong, and what the people running it need on a busy morning. Some questions were not mine to answer, so they went to the people who could. Tax and invoicing questions went to the chartered accountant, and terms and customer policies to the lawyer. I turned their answers into specifications, and kept every open question in one list, each with its owner, until it was decided.</p>
 
-  <h2>Fast, with AI coding agents</h2>
-  <p>I built RationMart with AI coding agents doing much of the typing, and me doing the deciding. With clear specifications, the first working versions of all four apps were running on the first day of commits. The next two months were about making them right: I used the system myself, and what I found became fixes and features.</p>
-  <p>Agents are fast, and they also repeat mistakes with total confidence. So I wrote rules they must follow above any instruction: a set of golden rules, a project guide that every agent reads first, and step-by-step skills for risky jobs like changing the database. Every time an agent repeated a mistake, the rule that would have stopped it was added.</p>
+  <h2>Fast, without cutting corners</h2>
+  <p>I built RationMart with modern development tools and a habit of writing clear specifications first. With those in place, the first working versions of all four apps were running on the first day of commits. The next two months were about making them right: I used the system myself, and what I found became fixes and features.</p>
+  <p>Speed only helps if quality keeps up. So I wrote down the rules every change has to follow: a set of golden rules, a project guide that explains how the codebase works and how to test it, and step-by-step checklists for risky jobs like changing the database. Whenever a mistake happened twice, the rule that would have stopped it was added.</p>
   <div class="evidence">
     <p>See it in the code:</p>
     <ul>
-      <li><a href="https://github.com/kevinking1983/rationmart/blob/HEAD/AGENTS.md">AGENTS.md</a>, the guide every coding agent reads first</li>
+      <li><a href="https://github.com/kevinking1983/rationmart/blob/HEAD/AGENTS.md">The project guide</a>: how the code is laid out and how to test a change</li>
       <li><a href="https://github.com/kevinking1983/rationmart/blob/HEAD/docs/golden-rules.md">The golden rules</a></li>
-      <li><a href="https://github.com/kevinking1983/rationmart/tree/HEAD/.claude/skills">Project skills</a> for database changes and warehouse models</li>
+      <li><a href="https://github.com/kevinking1983/rationmart/tree/HEAD/.claude/skills">Step-by-step checklists</a> for database changes and warehouse models</li>
     </ul>
   </div>
 
