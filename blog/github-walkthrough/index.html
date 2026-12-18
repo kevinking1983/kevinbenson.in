@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A walk through my GitHub | Kevin Benson</title>
-<meta name="description" content="A guided tour of Kevin Benson&#x27;s GitHub: RationMart, the Autonomous Company Operator, Scholarship Navigator, Ledger, and the learning repositories.">
+<meta name="description" content="A guided tour of Kevin Benson&#x27;s GitHub: RationMart, Ledger, and the learning repositories.">
 <meta property="og:title" content="A walk through my GitHub | Kevin Benson">
-<meta property="og:description" content="A guided tour of Kevin Benson&#x27;s GitHub: RationMart, the Autonomous Company Operator, Scholarship Navigator, Ledger, and the learning repositories.">
+<meta property="og:description" content="A guided tour of Kevin Benson&#x27;s GitHub: RationMart, Ledger, and the learning repositories.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://kevinbenson.in/blog/github-walkthrough/">
 <meta property="og:image" content="https://kevinbenson.in/images/social-card.jpg">
@@ -29,7 +29,7 @@
 <div class="progress" aria-hidden="true"></div>
 <header class="site-head">
   <div class="wrap">
-    <a class="wordmark" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M6 23 C11 23 11 9 16 9 S21 23 26 23" fill="none" stroke="#3FBF9F" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="9" r="3.2" fill="#F0B429"/></svg>Kevin Benson</a>
+    <a class="wordmark" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M6 23 C11 23 11 9 16 9 S21 23 26 23" fill="none" stroke="#3FBF9F" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="9" r="3.2" fill="#F0B429"/></svg><span class="wm-first">Kudali</span> Kevin Benson</a>
     <nav class="site-nav" aria-label="Main"><a href="../../blog/road-to-iit/">Story</a><a href="../../#work">Work</a><a href="../../blog/" aria-current="page">Writing</a><a href="https://github.com/kevinking1983">GitHub</a></nav>
   </div>
 </header>
@@ -39,7 +39,7 @@
     <a class="crumb" href="../../blog/">Writing</a>
     <h1>A walk through my GitHub</h1>
     <p class="dek">Where to look, and what each repository shows.</p>
-    <p class="meta">6 min read</p>
+    <p class="meta">3 min read</p>
   </div>
 </header>
 <article class="prose">
@@ -61,22 +61,6 @@
     </tbody>
   </table>
   </div>
-
-  <h2 id="company-operator">Autonomous Company Operator</h2>
-  <p>An AI employee for QuickBite, a fictional food delivery company. Given a ticket like "my Coke wasn't in the bag", it works out the job from the company's own procedures, operates three separate back-office web apps in a real browser, asks a person when policy requires it, and then independently checks that the result really happened before reporting back with evidence.</p>
-  <figure>
-    <img src="../../images/company-operator-live.webp" alt="The operator's dashboard showing a live run" width="1440" height="900" loading="lazy">
-    <figcaption>The operator's dashboard during a live run.</figcaption>
-  </figure>
-  <p>What I would open first: <a href="https://github.com/kevinking1983/autonomous-company-operator/blob/HEAD/docs/ARCHITECTURE.md">the architecture</a>, then <a href="https://github.com/kevinking1983/autonomous-company-operator/blob/HEAD/docs/DECISIONS.md">the decisions behind it</a>, then <a href="https://github.com/kevinking1983/autonomous-company-operator/tree/HEAD/company_packs/quickbite">the company pack</a>, where the procedures and policies live as data, so new ticket types need no new code. It is typed Python with more than 200 tests, many of them run against the real sandbox in a browser.</p>
-
-  <h2 id="scholarship-navigator">Scholarship Navigator</h2>
-  <p>Team Twin Paradox's entry at HackIIITD 2026, held by the Tech Council of IIIT Delhi. Every year, scholarships go unclaimed because students never find them or give up on confusing forms. A student describes themselves once; the app searches government and private portals, reads each scheme's amount, deadline, eligibility and documents, explains why the student does or does not qualify, and pre-fills the application.</p>
-  <figure>
-    <img src="../../images/scholarship-navigator-results.webp" alt="Scholarship Navigator showing matched scholarships with reasons" width="1600" height="1150" loading="lazy">
-    <figcaption>Matched scholarships, each with the reasons a student qualifies or not.</figcaption>
-  </figure>
-  <p>The safety rules are enforced in code, not just promised: it never presses submit, never enters passwords or one-time codes, and never stores a student's sensitive details. Open <a href="https://github.com/kevinking1983/scholarship-navigator/blob/HEAD/backend/matcher.py">the matcher</a> to see how eligibility is decided.</p>
 
   <h2 id="ledger">Ledger: one app, built twice</h2>
   <p>A sign-up, sign-in and protected-page app, built twice to compare two designs: once with <a href="https://github.com/kevinking1983/MERNproj">MongoDB, Express, React and Node</a>, and once with <a href="https://github.com/kevinking1983/reactnodeproj">React and Node on plain JSON files</a> with an append-only activity log. Both have password reset by email, and both were deployed.</p>

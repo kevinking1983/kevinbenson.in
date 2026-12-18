@@ -73,6 +73,7 @@ a:hover { color: var(--route); }
 .site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.1rem; flex-wrap: wrap; }
 .wordmark { font-weight: 700; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.01em; display: inline-flex; align-items: center; gap: .55rem; }
 .wordmark svg { width: 22px; height: 22px; }
+.wordmark .wm-first { font-weight: 400; color: var(--muted); }
 .site-nav { display: flex; gap: 1.4rem; font-size: .98rem; }
 .site-nav a { text-decoration: none; color: var(--muted); }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--route); }
@@ -89,7 +90,8 @@ a:hover { color: var(--route); }
   letter-spacing: -0.035em;
   font-weight: 700;
   margin: 0 0 1.25rem;
-  max-width: 15ch;
+  max-width: 17ch;
+  text-wrap: balance;
 }
 .hero .lede { font-family: var(--serif); font-size: 1.35rem; line-height: 1.5; max-width: 54ch; margin: 0; color: var(--ink); }
 .hero .lede + .lede { margin-top: .9rem; color: var(--muted); font-size: 1.15rem; }
@@ -177,7 +179,7 @@ a:hover { color: var(--route); }
 .post-head { padding-block: 3.5rem 1.5rem; }
 .post-head .crumb { font-size: .95rem; color: var(--muted); text-decoration: none; }
 .post-head .crumb:hover { color: var(--route); }
-.post-head h1 { font-size: var(--step-4); line-height: 1.04; letter-spacing: -0.035em; margin: 1rem 0 1rem; max-width: 20ch; }
+.post-head h1 { font-size: var(--step-4); line-height: 1.04; letter-spacing: -0.035em; margin: 1rem 0 1rem; max-width: 20ch; text-wrap: balance; }
 .post-head .dek { font-family: var(--serif); font-size: 1.4rem; line-height: 1.45; color: var(--muted); max-width: 50ch; margin: 0; }
 .post-head .meta { margin-top: 1.25rem; font-size: .95rem; color: var(--muted); }
 
